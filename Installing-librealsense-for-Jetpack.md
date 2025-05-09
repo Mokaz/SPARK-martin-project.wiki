@@ -17,3 +17,7 @@ sudo make install
 # 5. Add the udev rule that lets non-root apps access the camera
 sudo cp ../config/99-realsense-libusb.rules /etc/udev/rules.d/
 sudo udevadm control --reload-rules && sudo udevadm trigger
+
+6. realsense ros build 4.54.1 download and put in src
+# a) Top-level CMakeLists
+sed -i 's/find_package(realsense2 .*)/find_package(realsense2 2.53.1 REQUIRED)/' CMakeLists.txt
