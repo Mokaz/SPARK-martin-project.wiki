@@ -1,3 +1,3 @@
-Welcome to the SPARK-martin-project wiki!
+Welcome to the Hydra UAV wiki!
 
-Here you will learn how to use the drone and stuff
+Here you will learn how to setup and run Hydra on the drone.
