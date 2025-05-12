@@ -1,9 +1,17 @@
-1. Grab the controller
-2. Bind it
-3. Arm the drone
+# Preflight Checks
+1. Ensure that both batteries have sufficient charge and are plugged in correctly
+2. Make sure nothing is blocking the propellers
+3. Use zipties to strap in any loose cables
 
-Fly manually
+<img src="https://github.com/user-attachments/assets/28bf200b-8d2c-405b-b43e-8620dbe27b81" width="379" height="468">
 
-Or 
-
-Use offboard mode
+# Connecting the RC controller
+1. Turn on the Spektrum DXe controller buy sliding the middle switch up
+2. If RC receiver light (orange) on the drone is flashing rapidly, the controller needs rebinding.
+  - Rebind by holding the “bind” button down and turning on the controller
+3. Turn off kill switches
+- Flap -> 1
+- Rate -> Lo
+- Motor/Thro -> Arm
+4. Arm the drone
+- Use QGroundControl manual control or the offboard control script in this repo for autonomous control
