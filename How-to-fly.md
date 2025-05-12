@@ -13,5 +13,5 @@
 - Flap -> 1
 - Rate -> Lo
 - Motor/Thro -> Arm
-4. Arm the drone
+# Arm the drone
 - Use QGroundControl manual control or the offboard control script in this repo for autonomous control
