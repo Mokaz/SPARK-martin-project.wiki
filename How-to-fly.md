@@ -5,6 +5,10 @@
 
 <img src="https://github.com/user-attachments/assets/28bf200b-8d2c-405b-b43e-8620dbe27b81" width="379" height="468">
 
+# Connecting the batteries
+Connect the connectors shown in the images.
+![Big_battery.png](docs/images/Big_battery.png)
+
 # Connecting the RC controller
 ### 1. Turn on the Spektrum DXe controller buy sliding the middle switch up
 ### 2. If RC receiver (Holybro SiK Telemetry Radio) light (orange) on the drone is flashing rapidly, the controller needs rebinding.
