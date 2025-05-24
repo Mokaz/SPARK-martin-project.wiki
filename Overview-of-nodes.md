@@ -21,7 +21,7 @@ ros2 run spark_softdrone t265_to_map_tf_publisher
 ```
 
 ### [t265_odom_to_mavros_bridge.cpp](https://github.com/Mokaz/SPARK-martin-project/blob/main/src/spark_softdrone/src/t265_odom_to_mavros_bridge.cpp)
-Subscribes to T265 odom topics and publishes pose data to MAVROS (which will in turn send pose data to Pixhawk)  
+Subscribes to T265 odom topics, computes coordinates of `base_link` by using T265 data and publishes pose of `base_link` to MAVROS (which will in turn send pose data to Pixhawk)  
 ```bash
 ros2 run spark_softdrone t265_odom_to_mavros_bridge
 ```
