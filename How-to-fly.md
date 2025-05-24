@@ -27,7 +27,8 @@ Connect the connectors as shown in the images.
 - Flap -> 1
 - Rate -> Lo
 - Motor/Thro -> Arm
-# Arm the drone
+
+# Arming the drone
 ### Manual control
 - Use [QGroundControl](https://qgroundcontrol.com/) manual control. Connect the Holybro SiK Telemetry Radio to your ground control computer and launch the program. 
 
