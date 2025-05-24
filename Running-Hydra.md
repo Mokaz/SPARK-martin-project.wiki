@@ -10,7 +10,7 @@ Build the workspace using colcon
 ```bash
 cd ~/hydra_ws
 source install/setup.bash
-ros2 launch hydra_ros uhumans2.launch.yaml
+ros2 launch hydra_ros UAV.launch.yaml
 ```
 
 ## Run Semantic segmentation
