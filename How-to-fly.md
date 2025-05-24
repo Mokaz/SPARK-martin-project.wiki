@@ -1,15 +1,15 @@
 # Preflight Checks
-1. Ensure that both batteries have sufficient charge and are plugged in correctly
-2. Make sure nothing is blocking the propellers
-3. Use zipties to strap in any loose cables
+### 1. Ensure that both batteries have sufficient charge and are plugged in correctly
+### 2. Make sure nothing is blocking the propellers
+### 3. Use zipties to strap in any loose cables
 
 <img src="https://github.com/user-attachments/assets/28bf200b-8d2c-405b-b43e-8620dbe27b81" width="379" height="468">
 
 # Connecting the RC controller
-1. Turn on the Spektrum DXe controller buy sliding the middle switch up
-2. If RC receiver (Holybro SiK Telemetry Radio) light (orange) on the drone is flashing rapidly, the controller needs rebinding.
+### 1. Turn on the Spektrum DXe controller buy sliding the middle switch up
+### 2. If RC receiver (Holybro SiK Telemetry Radio) light (orange) on the drone is flashing rapidly, the controller needs rebinding.
   - Rebind by holding the “bind” button while turning on the controller. Keep holding the bind button until the RC receiver stops flashing. 
-3. Turn off kill switches
+### 3. Turn off kill switches
 - Flap -> 1
 - Rate -> Lo
 - Motor/Thro -> Arm
