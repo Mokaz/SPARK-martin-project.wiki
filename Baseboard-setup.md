@@ -38,7 +38,7 @@ param set UXRCE_DDS_AG_IP -1062731775 # The int32 version of 192.168.0.1
 ```
 
 ## Jetson configured system services
-Getty has been enable SSH over radio the system service is run at boot `/etc/systemd/system/serial-getty@ttyUSB0.service`. This was enabled using:
+Getty has been enabled on the `dev/ttyUSB0` to allow for SSH access over radio the system service is run at boot `/etc/systemd/system/serial-getty@ttyUSB0.service`. This was enabled using:
 ```bash
 sudo systemctl enable serial-getty@ttyUSB0.service
 sudo systemctl start serial-getty@ttyUSB0.service
