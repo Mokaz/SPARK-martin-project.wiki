@@ -8,7 +8,7 @@
 # Connecting the RC controller
 1. Turn on the Spektrum DXe controller buy sliding the middle switch up
 2. If RC receiver light (orange) on the drone is flashing rapidly, the controller needs rebinding.
-  - Rebind by holding the “bind” button and turning on the controller
+  - Rebind by holding the “bind” button while turning on the controller. Keep holding the bind button until the RC receiver stops flashing. 
 3. Turn off kill switches
 - Flap -> 1
 - Rate -> Lo
