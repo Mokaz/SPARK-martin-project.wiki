@@ -7,7 +7,7 @@ Loads the drone mesh and starts the ROS2 Robot state publisher
 ros2 launch spark_softdrone robot_state_publisher.launch.py
 ```
 
-## Nodes inside `src/spark_softdrone/src/`
+## Nodes in `src/spark_softdrone/src/`
 ### [t265_node.cpp](https://github.com/Mokaz/SPARK-martin-project/blob/main/src/spark_softdrone/src/t265_node.cpp)
 Interfaces the T265 using librealsense, publishes to topics `rs_t265/odom` and `rs_t265/imu`
 ```bash
