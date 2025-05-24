@@ -1,12 +1,20 @@
-# (WIP) here are some useful commands for now:
-### Terminal 1
+# Create a workspace for your Hydra installation
+Follow the ROS2 installation guide: https://github.com/MIT-SPARK/Hydra-ROS/blob/ros2/doc/ros2_setup.md
 
+# Copy over UAV launch file
+Copy `main/hydra/UAV.launch.yaml` to the launch folder of `hydra_ros`
+
+Build the workspace using colcon
+
+# Source and run Hydra
+```bash
 cd ~/hydra_ws
-srcinstall
+source install/setup.bash
 ros2 launch hydra_ros uhumans2.launch.yaml
+```
 
-### Terminal 2
-ros2 bag play /home/spark/Downloads/uHumans2_office_unpacked/uHumans2_office_s1_00h_v2/uHumans2_office_s1_00h_v2.db3 --clock --qos-profile-overrides-path ~/.tf_overrides.yaml
-
-### Semantic segmentation
+# Run Semantic segmentation
+```bash
 ros2 launch semantic_inference_ros closed_set.yaml model_file:=ade20k-efficientvit_seg_l2.onnx
+```
+
