@@ -7,11 +7,18 @@
 
 # Connecting the RC controller
 1. Turn on the Spektrum DXe controller buy sliding the middle switch up
-2. If RC receiver light (orange) on the drone is flashing rapidly, the controller needs rebinding.
+2. If RC receiver (Holybro SiK Telemetry Radio) light (orange) on the drone is flashing rapidly, the controller needs rebinding.
   - Rebind by holding the “bind” button while turning on the controller. Keep holding the bind button until the RC receiver stops flashing. 
 3. Turn off kill switches
 - Flap -> 1
 - Rate -> Lo
 - Motor/Thro -> Arm
 # Arm the drone
-- Use QGroundControl manual control or the offboard control script in this repo for autonomous control
+### Manual control
+- Use [QGroundControl](https://qgroundcontrol.com/) manual control. Connect the Holybro SiK Telemetry Radio to the your ground control computer and launch the program. 
+
+### Autonomous flight
+- Use offboard control script in this repo for autonomous flight. This will arm the drone and command the drone to hover. 
+```bash
+ros2 run spark_softdrone offboard_control_srv
+```
