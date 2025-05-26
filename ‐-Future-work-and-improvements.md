@@ -7,3 +7,9 @@ Currently launching MAVROS could take anywhere from a few seconds to many minute
 
 ## T265 pose conversions to Pixhawk 
 The current way of finding the correct transformations to apply to the T265 pose data before sending it to MAVROS is messy, requiring multiple TF lookups with nodes waiting for each other to publish TF's. There should be a cleaner way to do this.
+
+## Make T265 and D455 boot more consistently
+The T265 will ALWAYS require you to unplug and replug it before use. D455 also sometimes fails to boot automatically and requires a replug. 
+
+## Find a better way to launch all the required nodes
+The [`full_localization_stack.launch.py`](https://github.com/Mokaz/SPARK-martin-project/blob/main/src/spark_softdrone/launch/full_localization_stack.launch.py) launch file is inconsistent. It is better to launch all the nodes one by one. However, this is tedious work, and there should be a better way to launch all the nodes.
